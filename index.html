@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>50/50 Chance Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <header>
+            <h1>50/50</h1>
+            <p>運命の選択</p>
+        </header>
+
+        <div class="score-display">
+            <div class="score-label">CURRENT STREAK</div>
+            <div id="current-streak" class="score-value">0</div>
+        </div>
+
+        <div class="game-area">
+            <button id="btn-left" class="choice-btn" data-choice="0">
+                <span class="btn-inner"></span>
+                <span class="key-hint">S</span>
+            </button>
+            <button id="btn-right" class="choice-btn" data-choice="1">
+                <span class="btn-inner"></span>
+                <span class="key-hint">D</span>
+            </button>
+        </div>
+
+        <div id="message-area" class="message-area hidden">
+            <p id="game-message"></p>
+            <button id="retry-btn">TRY AGAIN</button>
+        </div>
+
+        <div class="ranking-container">
+            <h2>TOP 5 STREAKS</h2>
+            <ul id="ranking-list">
+                <!-- Ranking items will be injected here -->
+                <li class="empty-rank">No records yet</li>
+            </ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
